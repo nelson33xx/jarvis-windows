@@ -1,13 +1,13 @@
-using Jarvis.Core;
+using Zunaira.Core;
 
-var cases = new (string? Input, JarvisCommand Expected)[]
+var cases = new (string? Input, ZunairaCommand Expected)[]
 {
-    ("help", JarvisCommand.Help),
-    ("WHAT CAN YOU DO", JarvisCommand.Help),
-    (" git status ", JarvisCommand.GitStatus),
-    ("what changed in my project", JarvisCommand.GitStatus),
-    ("delete all files", JarvisCommand.Unknown),
-    (null, JarvisCommand.Unknown)
+    ("help", ZunairaCommand.Help),
+    ("WHAT CAN YOU DO", ZunairaCommand.Help),
+    (" git status ", ZunairaCommand.GitStatus),
+    ("what changed in my project", ZunairaCommand.GitStatus),
+    ("delete all files", ZunairaCommand.Unknown),
+    (null, ZunairaCommand.Unknown)
 };
 
 foreach (var (input, expected) in cases)
@@ -22,7 +22,7 @@ foreach (var (input, expected) in cases)
 
 Console.WriteLine($"PASS: {cases.Length} command parsing cases");
 
-string temporaryRepository = Path.Combine(Path.GetTempPath(), $"jarvis-test-{Guid.NewGuid():N}");
+string temporaryRepository = Path.Combine(Path.GetTempPath(), $"zunaira-test-{Guid.NewGuid():N}");
 Directory.CreateDirectory(temporaryRepository);
 try
 {

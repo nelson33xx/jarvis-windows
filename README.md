@@ -1,4 +1,4 @@
-# Jarvis Windows
+# Zunaira Windows (Zunu)
 
 A personal voice assistant built in small, testable steps. The first milestone is a text interface that safely reads Git status. Voice input, speaker matching, desktop control and speech output follow in later milestones.
 
@@ -7,8 +7,8 @@ A personal voice assistant built in small, testable steps. The first milestone i
 Install the .NET 10 SDK and Git. In PowerShell, from this repository's root:
 
 ```powershell
-dotnet run --project .\tests\Jarvis.Core.Tests\Jarvis.Core.Tests.csproj
-dotnet run --project .\src\Jarvis.Cli\Jarvis.Cli.csproj -- --repo 'C:\Users\NelsonSudani\AppData\Local\AntiAgentX\backend-clean'
+dotnet run --project .\tests\Zunaira.Core.Tests\Zunaira.Core.Tests.csproj
+dotnet run --project .\src\Zunaira.Cli\Zunaira.Cli.csproj -- --repo 'C:\Users\NelsonSudani\AppData\Local\AntiAgentX\backend-clean'
 ```
 
 At the `You >` prompt, enter `git status`, `help`, or `quit`. The sample path is a local repository you may already have; select a different Git repository if needed.

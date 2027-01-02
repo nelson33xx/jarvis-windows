@@ -1,6 +1,6 @@
 using System.Diagnostics;
 
-namespace Jarvis.Core;
+namespace Zunaira.Core;
 
 public sealed class GitStatusTool
 {

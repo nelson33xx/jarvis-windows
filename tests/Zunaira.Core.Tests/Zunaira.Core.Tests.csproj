@@ -6,6 +6,6 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="../../src/Jarvis.Core/Jarvis.Core.csproj" />
+    <ProjectReference Include="../../src/Zunaira.Core/Zunaira.Core.csproj" />
   </ItemGroup>
 </Project>
